@@ -1,12 +1,21 @@
 {
- "generated_at": "2026-12-13 06:08 UTC",
- "count": 615,
+ "generated_at": "2026-12-13 21:47 UTC",
+ "count": 616,
  "stats": {
   "sources": 180,
   "ats": 27,
-  "responded": 158
+  "responded": 159
  },
  "jobs": [
+  {
+   "company": "Deloitte",
+   "title": "New Grad 2027: AI & Data, Data Modernization & Migration (DMM)",
+   "location": "H3B, Canada",
+   "url": "https://go.vansh.nyc/1Zm",
+   "first_seen": "2026-12-13",
+   "posted": "2026-12-13",
+   "category": "AI/ML"
+  },
   {
    "company": "Apple",
    "logo": "logos/apple.com.png",
@@ -2379,6 +2388,16 @@
    "category": "SDE"
   },
   {
+   "company": "Nokia",
+   "logo": "logos/nokia.com.png",
+   "title": "Software Development Engineer",
+   "location": "Canada",
+   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42107",
+   "first_seen": "2026-11-24",
+   "posted": "2026-11-24",
+   "category": "SDE"
+  },
+  {
    "company": "Maya HTT",
    "logo": "logos/mayahtt.com.jpg",
    "title": "NX CAD application engineer",
@@ -3503,16 +3522,6 @@
    "first_seen": "2026-11-10",
    "posted": "2026-11-10",
    "category": "SDE"
-  },
-  {
-   "company": "Dropbox",
-   "logo": "logos/dropbox.com.png",
-   "title": "Security Engineer, IAM",
-   "location": "Remote - Canada: Select locations",
-   "url": "https://jobs.dropbox.com/listing/8328537?gh_jid=8328537",
-   "first_seen": "2026-11-10",
-   "posted": "2026-11-10",
-   "category": "Security"
   },
   {
    "company": "1Password",
