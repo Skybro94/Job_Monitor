@@ -60,7 +60,7 @@
   "last_ok": "2026-12-16"
  },
  "Arctic Wolf": {
-  "fail_runs": 3,
+  "fail_runs": 4,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-14",
   "reported_fail": true
@@ -71,7 +71,7 @@
  },
  "Autodesk": {
   "empty_since": "2026-11-05",
-  "fail_runs": 12,
+  "fail_runs": 13,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-09",
   "reported_empty": true,
@@ -82,9 +82,10 @@
   "last_ok": "2026-12-16"
  },
  "BMO": {
-  "fail_runs": 2,
+  "fail_runs": 3,
   "last_error": "HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-15"
+  "last_ok": "2026-12-15",
+  "reported_fail": true
  },
  "BinSentry": {
   "fail_runs": 0,
@@ -92,13 +93,13 @@
   "last_ok": "2026-12-16"
  },
  "BlackBerry": {
-  "fail_runs": 7,
+  "fail_runs": 8,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-12",
   "reported_fail": true
  },
  "BlackBerry (Security)": {
-  "fail_runs": 9,
+  "fail_runs": 10,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-10",
   "reported_fail": true
@@ -108,7 +109,7 @@
   "last_ok": "2026-12-16"
  },
  "CIBC": {
-  "fail_runs": 3,
+  "fail_runs": 4,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-14",
   "reported_fail": true
@@ -143,7 +144,7 @@
   "last_ok": "2026-12-16"
  },
  "Ciena": {
-  "fail_runs": 20,
+  "fail_runs": 21,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-06",
   "reported_fail": true
@@ -180,13 +181,13 @@
   "last_ok": "2026-12-16"
  },
  "CrowdStrike": {
-  "fail_runs": 3,
+  "fail_runs": 4,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-14",
   "reported_fail": true
  },
  "Cursor": {
-  "fail_runs": 30,
+  "fail_runs": 31,
   "last_error": "HTTP Error 404: Not Found",
   "last_ok": "2026-11-30",
   "reported_fail": true
@@ -310,7 +311,7 @@
   "last_ok": "2026-12-16"
  },
  "Google (Security)": {
-  "fail_runs": 1,
+  "fail_runs": 0,
   "last_error": "HTTP Error 502: Bad Gateway",
   "last_ok": "2026-12-16"
  },
@@ -352,13 +353,13 @@
  },
  "Intel": {
   "empty_since": "2026-10-20",
-  "fail_runs": 1,
+  "fail_runs": 2,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-16",
   "reported_empty": true
  },
  "Interac": {
-  "fail_runs": 29,
+  "fail_runs": 30,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-01",
   "reported_fail": true
@@ -397,7 +398,7 @@
   "last_ok": "2026-12-16"
  },
  "Magical": {
-  "fail_runs": 49,
+  "fail_runs": 50,
   "last_error": "HTTP Error 404: Not Found",
   "last_ok": "2026-11-24",
   "reported_fail": true
@@ -407,7 +408,7 @@
   "last_ok": "2026-12-16"
  },
  "Mastercard": {
-  "fail_runs": 7,
+  "fail_runs": 8,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-12",
   "reported_fail": true
@@ -425,12 +426,12 @@
   "last_ok": "2026-12-16"
  },
  "Microsoft": {
-  "fail_runs": 1,
+  "fail_runs": 2,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-16"
  },
  "Microsoft (Security)": {
-  "fail_runs": 1,
+  "fail_runs": 2,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-16"
  },
@@ -455,7 +456,7 @@
   "last_ok": "2026-12-16"
  },
  "NVIDIA": {
-  "fail_runs": 3,
+  "fail_runs": 4,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-14",
   "reported_fail": true
@@ -584,7 +585,7 @@
   "last_ok": "2026-12-16"
  },
  "SAP": {
-  "fail_runs": 202,
+  "fail_runs": 203,
   "last_error": "HTTP Error 404: Not Found",
   "reported_fail": true
  },
@@ -622,7 +623,7 @@
   "last_ok": "2026-12-16"
  },
  "Snap": {
-  "fail_runs": 7,
+  "fail_runs": 8,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-12",
   "reported_fail": true
@@ -661,15 +662,16 @@
   "last_ok": "2026-12-16"
  },
  "TD": {
-  "fail_runs": 54,
+  "fail_runs": 55,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-11-22",
   "reported_fail": true
  },
  "TD (Security)": {
-  "fail_runs": 2,
+  "fail_runs": 3,
   "last_error": "HTTP Error 429: Too Many Requests",
-  "last_ok": "2026-12-15"
+  "last_ok": "2026-12-15",
+  "reported_fail": true
  },
  "Tailscale": {
   "fail_runs": 0,
@@ -680,7 +682,7 @@
   "last_ok": "2026-12-16"
  },
  "Thomson Reuters": {
-  "fail_runs": 17,
+  "fail_runs": 18,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-06",
   "reported_fail": true
@@ -690,7 +692,7 @@
   "last_ok": "2026-12-16"
  },
  "Trend Micro": {
-  "fail_runs": 4,
+  "fail_runs": 5,
   "last_error": "HTTP Error 429: Too Many Requests",
   "last_ok": "2026-12-13",
   "reported_fail": true
@@ -784,7 +786,7 @@
   "last_ok": "2026-12-16"
  },
  "xAI": {
-  "fail_runs": 30,
+  "fail_runs": 31,
   "last_error": "HTTP Error 404: Not Found",
   "last_ok": "2026-11-30",
   "reported_fail": true
