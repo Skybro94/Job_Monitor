@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-19 10:40 UTC",
- "count": 657,
+ "generated_at": "2026-12-19 15:41 UTC",
+ "count": 656,
  "stats": {
   "sources": 180,
   "ats": 27,
-  "responded": 150
+  "responded": 148
  },
  "jobs": [
   {
@@ -725,6 +725,16 @@
    "location": "USA",
    "url": "https://apply.workable.com/j-mack/j/998B336AFB/",
    "first_seen": "2026-10-23",
+   "posted": "2026-12-16",
+   "category": "SDE"
+  },
+  {
+   "company": "Cisco",
+   "logo": "logos/cisco.com.png",
+   "title": "Software Developer",
+   "location": "Ottawa, Ontario, Canada",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Ottawa-Ontario-Canada/Software-Developer_2019397",
+   "first_seen": "2026-10-21",
    "posted": "2026-12-16",
    "category": "SDE"
   },
@@ -2053,16 +2063,6 @@
    "category": "SDE"
   },
   {
-   "company": "BlackBerry",
-   "logo": "logos/blackberry.com.png",
-   "title": "QNX Cybersecurity Analyst",
-   "location": "Ottawa, Ontario",
-   "url": "https://bb.wd3.myworkdayjobs.com/en-US/BlackBerry/job/Ottawa-Ontario/QNX-Cybersecurity-Analyst_20260355-2",
-   "first_seen": "2026-12-09",
-   "posted": "2026-12-07",
-   "category": "Security"
-  },
-  {
    "company": "Astera Labs",
    "logo": "logos/asteralabs.com.png",
    "title": "New Grad 2027: Platform Software Diagnostics Engineer",
@@ -2496,16 +2496,6 @@
    "first_seen": "2026-12-04",
    "posted": "2026-12-02",
    "category": "SDE"
-  },
-  {
-   "company": "NVIDIA",
-   "logo": "logos/nvidia.com.png",
-   "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
-   "location": "Canada, Toronto; Canada, Remote",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447",
-   "first_seen": "2026-12-04",
-   "posted": "2026-12-02",
-   "category": "AI/ML"
   },
   {
    "company": "Microsoft",
