@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-20 01:28 UTC",
- "count": 652,
+ "generated_at": "2026-12-20 07:02 UTC",
+ "count": 647,
  "stats": {
   "sources": 180,
   "ats": 27,
-  "responded": 149
+  "responded": 151
  },
  "jobs": [
   {
@@ -283,15 +283,6 @@
    "url": "https://go.vansh.nyc/24R",
    "first_seen": "2026-12-18",
    "posted": "2026-12-18",
-   "category": "SDE"
-  },
-  {
-   "company": "Scotiabank",
-   "logo": "logos/scotiabank.com.png",
-   "title": "Software Engineer",
-   "location": "Toronto, ON, CA, M5H 1H1",
-   "url": "https://jobs.scotiabank.com/job/Toronto-Software-Engineer-ON-M5H-1H1/609148717/",
-   "first_seen": "2026-12-18",
    "category": "SDE"
   },
   {
@@ -1745,26 +1736,6 @@
    "category": "SDE"
   },
   {
-   "company": "TD",
-   "logo": "logos/td.com.png",
-   "title": "Associate Software Engineer",
-   "location": "Toronto, Ontario",
-   "url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Associate-Software-Engineer_R_1522720",
-   "first_seen": "2026-12-20",
-   "posted": "2026-12-10",
-   "category": "SDE"
-  },
-  {
-   "company": "TD",
-   "logo": "logos/td.com.png",
-   "title": "Associate Software Engineer",
-   "location": "Toronto, Ontario",
-   "url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Associate-Software-Engineer_R_1522710",
-   "first_seen": "2026-12-20",
-   "posted": "2026-12-10",
-   "category": "SDE"
-  },
-  {
    "company": "NVIDIA",
    "logo": "logos/nvidia.com.png",
    "title": "Research Scientist New Grad - Advanced Packaging",
@@ -2114,16 +2085,6 @@
    "category": "SDE"
   },
   {
-   "company": "TD",
-   "logo": "logos/td.com.png",
-   "title": "Associate Software Engineer",
-   "location": "Toronto, Ontario",
-   "url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Associate-Software-Engineer_R_1526413",
-   "first_seen": "2026-12-20",
-   "posted": "2026-12-08",
-   "category": "SDE"
-  },
-  {
    "company": "Remarcable",
    "title": "Associate Analytics Engineer 1",
    "location": "Vancouver, BC, Canada",
@@ -2276,16 +2237,6 @@
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114914",
    "first_seen": "2026-12-08",
    "posted": "2026-12-06",
-   "category": "SDE"
-  },
-  {
-   "company": "TD",
-   "logo": "logos/td.com.png",
-   "title": "Associate Software Engineer - Software Asset Management",
-   "location": "Toronto, Ontario",
-   "url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Associate-Software-Engineer---Software-Asset-Management_R_1517154",
-   "first_seen": "2026-12-20",
-   "posted": "2026-12-05",
    "category": "SDE"
   },
   {
@@ -2824,6 +2775,16 @@
    "first_seen": "2026-12-02",
    "posted": "2026-12-01",
    "category": "SDE"
+  },
+  {
+   "company": "NVIDIA",
+   "logo": "logos/nvidia.com.png",
+   "title": "Deep Learning Software Engineering Intern - Summer 2027",
+   "location": "Canada, Toronto; Canada, Remote",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1",
+   "first_seen": "2026-12-02",
+   "posted": "2026-12-01",
+   "category": "AI/ML"
   },
   {
    "company": "Marvell",
@@ -3791,24 +3752,6 @@
    "title": "DSP Applications Software Engineer - ASICS Engineering",
    "location": "Austin, TX",
    "url": "https://go.vansh.nyc/1Ec",
-   "first_seen": "2026-11-20",
-   "posted": "2026-11-20",
-   "category": "SDE"
-  },
-  {
-   "company": "Micron Technology",
-   "title": "AI Innovation Research Engineer (Master's)",
-   "location": "San Jose, CA",
-   "url": "https://go.vansh.nyc/1E1",
-   "first_seen": "2026-11-20",
-   "posted": "2026-11-20",
-   "category": "Research"
-  },
-  {
-   "company": "HPE",
-   "title": "Systems / Software Engineer I",
-   "location": "Sunnyvale, CA",
-   "url": "https://go.vansh.nyc/1E0",
    "first_seen": "2026-11-20",
    "posted": "2026-11-20",
    "category": "SDE"
@@ -4800,6 +4743,15 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8802222002?gh_jid=8802222002",
    "first_seen": "2026-09-29",
    "posted": "2026-09-28",
+   "category": "SDE"
+  },
+  {
+   "company": "Scotiabank",
+   "logo": "logos/scotiabank.com.png",
+   "title": "Software Engineer-\tGlobal Payments Engineering",
+   "location": "Toronto, ON, CA, M1L4S2",
+   "url": "https://jobs.scotiabank.com/job/Toronto-Software-Engineer-Global-Payments-Engineering-ON-M1L4S2/606433617/",
+   "first_seen": "2026-09-24",
    "category": "SDE"
   },
   {
