@@ -1,12 +1,61 @@
 {
- "generated_at": "2026-12-22 11:25 UTC",
- "count": 619,
+ "generated_at": "2026-12-22 18:15 UTC",
+ "count": 618,
  "stats": {
   "sources": 180,
   "ats": 27,
-  "responded": 147
+  "responded": 144
  },
  "jobs": [
+  {
+   "company": "Valsoft Corporation",
+   "logo": "logos/valsoftcorp.com.png",
+   "title": "Head of Engineering",
+   "location": "Remote; Canada",
+   "url": "https://apply.workable.com/valsoft-corp/j/84EEF0720C/",
+   "first_seen": "2026-12-22",
+   "posted": "2026-12-22",
+   "category": "SDE"
+  },
+  {
+   "company": "Tailscale",
+   "logo": "logos/tailscale.com.png",
+   "title": "Software Engineer, Privileged Access Management and Proxies",
+   "location": "Remote (Canada)",
+   "url": "https://job-boards.greenhouse.io/tailscale/jobs/4766339005",
+   "first_seen": "2026-12-22",
+   "posted": "2026-12-22",
+   "category": "SDE"
+  },
+  {
+   "company": "Tailscale",
+   "logo": "logos/tailscale.com.png",
+   "title": "Software Engineer, Backend",
+   "location": "Remote (Canada)",
+   "url": "https://job-boards.greenhouse.io/tailscale/jobs/4766345005",
+   "first_seen": "2026-12-22",
+   "posted": "2026-12-22",
+   "category": "SDE"
+  },
+  {
+   "company": "Scotiabank",
+   "logo": "logos/scotiabank.com.png",
+   "title": "Software Engineer (Java)",
+   "location": "Toronto, ON, CA, M5C2V9",
+   "url": "https://jobs.scotiabank.com/job/Toronto-Software-Engineer-%28Java%29-ON-M5C2V9/609195217/",
+   "first_seen": "2026-12-22",
+   "category": "SDE"
+  },
+  {
+   "company": "NVIDIA",
+   "logo": "logos/nvidia.com.png",
+   "title": "New Grad 2027: System Software Engineer",
+   "location": "Santa Clara, CA",
+   "url": "https://go.vansh.nyc/27q",
+   "first_seen": "2026-12-22",
+   "posted": "2026-12-22",
+   "category": "SDE"
+  },
   {
    "company": "Cisco",
    "logo": "logos/cisco.com.png",
@@ -94,16 +143,6 @@
    "url": "https://jobs.scotiabank.com/job/Toronto-Full-Stack-Software-Engineer-ON-M5H1H1/609180417/",
    "first_seen": "2026-12-21",
    "category": "SDE"
-  },
-  {
-   "company": "Royal Bank of Canada",
-   "logo": "logos/rbc.com.png",
-   "title": "Machine Learning Software Engineer New Grad",
-   "location": "Montreal, QC, Canada",
-   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MONTRAL-Quebec-Canada/Machine-Learning-Software-Engineer---New-Grad_R-0000195033",
-   "first_seen": "2026-12-21",
-   "posted": "2026-12-21",
-   "category": "AI/ML"
   },
   {
    "company": "Royal Bank of Canada",
@@ -582,26 +621,6 @@
    "category": "SDE"
   },
   {
-   "company": "Capital One",
-   "logo": "logos/capitalone.com.png",
-   "title": "Intern, Full Stack Software Engineer - Team Integrated Storefront - Summer 2027",
-   "location": "Toronto, ON",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266",
-   "first_seen": "2026-12-15",
-   "posted": "2026-12-18",
-   "category": "SDE"
-  },
-  {
-   "company": "Capital One",
-   "logo": "logos/capitalone.com.png",
-   "title": "Intern, Backend Software Engineer - Team Customer Acquisitions App Experience - Summer 2027",
-   "location": "Toronto, ON",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201",
-   "first_seen": "2026-12-15",
-   "posted": "2026-12-18",
-   "category": "SDE"
-  },
-  {
    "company": "InstaLILY",
    "title": "Software Engineer 1",
    "location": "Toronto, ON, Canada",
@@ -815,15 +834,6 @@
    "location": "Seattle, WA",
    "url": "https://www.amazon.jobs/jobs/10629546/apply",
    "first_seen": "2026-12-19",
-   "posted": "2026-12-16",
-   "category": "SDE"
-  },
-  {
-   "company": "Republic Services",
-   "title": "Full Stack Engineer 1",
-   "location": "Remote in USA",
-   "url": "https://republic.wd5.myworkdayjobs.com/Republic/job/Remote---USA/Full-Stack-Engineer-I_R-190283",
-   "first_seen": "2026-12-17",
    "posted": "2026-12-16",
    "category": "SDE"
   },
@@ -1335,6 +1345,15 @@
   },
   {
    "company": "Celestica",
+   "title": "Software Engineer Graduate Development Program - Software",
+   "location": "Austin, TX",
+   "url": "https://careers.celestica.com/job/Austin-Engineer,-Software-Graduate-Development-Program-TX-73301/1458031533/?ats=successfactors",
+   "first_seen": "2026-12-15",
+   "posted": "2026-12-15",
+   "category": "SDE"
+  },
+  {
+   "company": "Celestica",
    "title": "New Grad 2027: Engineer, Program/Project Mgmt",
    "location": "San Jose, CA",
    "url": "https://go.vansh.nyc/20X",
@@ -1357,16 +1376,6 @@
    "location": "New York, NY; Atlanta, GA",
    "url": "https://go.vansh.nyc/20H",
    "first_seen": "2026-12-15",
-   "posted": "2026-12-15",
-   "category": "SDE"
-  },
-  {
-   "company": "CrowdStrike",
-   "logo": "logos/crowdstrike.com.png",
-   "title": "Software Development Engineer in Test - Agentic Automation (Remote, CAN)",
-   "location": "Canada - Remote AB; Canada - Remote ON; Canada - Remote NS; Canada - Remote NB; Canada - Remote BC; Canada - Remote, MB",
-   "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/CrowdStrikeCareers/job/Canada---Remote-AB/Software-Development-Engineer-in-Test---Agentic-Automation--Remote--CAN-_R30708",
-   "first_seen": "2026-11-02",
    "posted": "2026-12-15",
    "category": "SDE"
   },
@@ -1871,16 +1880,6 @@
    "first_seen": "2026-12-11",
    "posted": "2026-12-10",
    "category": "Other"
-  },
-  {
-   "company": "Intuit",
-   "logo": "logos/intuit.com.png",
-   "title": "Full-Stack Software Developer 1",
-   "location": "Toronto, ON, Canada",
-   "url": "https://jobs.intuit.com/job/toronto/software-developer-1-turbotax-canada/27595/104435986688",
-   "first_seen": "2026-12-11",
-   "posted": "2026-12-10",
-   "category": "SDE"
   },
   {
    "company": "Gauntlet Networks",
@@ -2687,16 +2686,6 @@
    "category": "SDE"
   },
   {
-   "company": "NVIDIA",
-   "logo": "logos/nvidia.com.png",
-   "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
-   "location": "Canada, Toronto; Canada, Remote",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447",
-   "first_seen": "2026-12-04",
-   "posted": "2026-12-02",
-   "category": "AI/ML"
-  },
-  {
    "company": "Microsoft",
    "logo": "logos/microsoft.com.png",
    "title": "Software Engineer",
@@ -3051,6 +3040,16 @@
    "first_seen": "2026-12-01",
    "posted": "2026-11-30",
    "category": "Security"
+  },
+  {
+   "company": "Snap",
+   "logo": "logos/snap.com.png",
+   "title": "Software Engineer, Backend, Level 5, Bitmoji (1 year fixed term)",
+   "location": "Toronto, Canada",
+   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Toronto-Canada/Software-Engineer--Backend--Level-5--Bitmoji--1-year-fixed-term-_R0047606-1",
+   "first_seen": "2026-12-02",
+   "posted": "2026-11-29",
+   "category": "SDE"
   },
   {
    "company": "Rivet Industries",
@@ -3624,6 +3623,16 @@
    "url": "https://go.vansh.nyc/1Gu",
    "first_seen": "2026-11-22",
    "posted": "2026-11-22",
+   "category": "SDE"
+  },
+  {
+   "company": "Snap",
+   "logo": "logos/snap.com.png",
+   "title": "Software Engineer, Android, Level 4 Bitmoji",
+   "location": "Toronto, Canada",
+   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Toronto-Canada/Software-Engineer--Android--Level-4_R0047083-1",
+   "first_seen": "2026-10-06",
+   "posted": "2026-11-21",
    "category": "SDE"
   },
   {
@@ -4478,15 +4487,6 @@
    "category": "SDE"
   },
   {
-   "company": "Scotiabank",
-   "logo": "logos/scotiabank.com.png",
-   "title": "Software Engineer-\tGlobal Payments Engineering",
-   "location": "Toronto, ON, CA, M1L4S2",
-   "url": "https://jobs.scotiabank.com/job/Toronto-Software-Engineer-Global-Payments-Engineering-ON-M1L4S2/606433617/",
-   "first_seen": "2026-09-24",
-   "category": "SDE"
-  },
-  {
    "company": "Huawei",
    "logo": "logos/huawei.com.png",
    "title": "Researcher – Agent Platform R&D",
@@ -4770,16 +4770,6 @@
    "url": "https://jobs.apple.com/en-ca/details/200682548/software-development-engineer-in-test-full-stack-creativity-apps?team=SFTWR",
    "first_seen": "2026-09-09",
    "posted": "2026-09-09",
-   "category": "SDE"
-  },
-  {
-   "company": "General Dynamics Mission Systems Canada",
-   "logo": "logos/gdmissionsystems.com.png",
-   "title": "System Engineering Analyst, Headquarters (HQ)",
-   "location": "Ottawa, ON, Canada",
-   "url": "https://jobs.smartrecruiters.com/gdmsi/744000147986279",
-   "first_seen": "2026-10-13",
-   "posted": "2026-09-07",
    "category": "SDE"
   },
   {
