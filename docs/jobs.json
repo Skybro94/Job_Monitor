@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-22 04:01 UTC",
- "count": 616,
+ "generated_at": "2026-12-22 11:25 UTC",
+ "count": 619,
  "stats": {
   "sources": 180,
   "ats": 27,
-  "responded": 141
+  "responded": 147
  },
  "jobs": [
   {
@@ -13,6 +13,16 @@
    "title": "Software Developer",
    "location": "Toronto, Ontario, Canada",
    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Toronto-Ontario-Canada/Software-Developer_2029913",
+   "first_seen": "2026-12-22",
+   "posted": "2026-12-22",
+   "category": "SDE"
+  },
+  {
+   "company": "Affirm",
+   "logo": "logos/affirm.com.png",
+   "title": "Software Engineer I",
+   "location": "Remote Canada",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8234910003",
    "first_seen": "2026-12-22",
    "posted": "2026-12-22",
    "category": "SDE"
@@ -51,7 +61,7 @@
    "logo": "logos/ebay.com.png",
    "title": "Software Engineer",
    "location": "Toronto, Canada",
-   "url": "https://ebay.wd5.myworkdayjobs.com/apply/job/Toronto/Software-Engineer_R0077819",
+   "url": "https://ebay.wd5.myworkdayjobs.com/apply/job/Toronto/Software-Engineer_R0077820",
    "first_seen": "2026-12-21",
    "posted": "2026-12-21",
    "category": "SDE"
@@ -61,7 +71,7 @@
    "logo": "logos/ebay.com.png",
    "title": "Software Engineer",
    "location": "Toronto, Canada",
-   "url": "https://ebay.wd5.myworkdayjobs.com/apply/job/Toronto/Software-Engineer_R0077820",
+   "url": "https://ebay.wd5.myworkdayjobs.com/apply/job/Toronto/Software-Engineer_R0077819",
    "first_seen": "2026-12-21",
    "posted": "2026-12-21",
    "category": "SDE"
@@ -336,26 +346,6 @@
    "category": "SDE"
   },
   {
-   "company": "Capital One",
-   "logo": "logos/capitalone.com.png",
-   "title": "Intern, Full Stack Software Engineer - Team Integrated Storefront - Summer 2027",
-   "location": "Toronto, ON",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266",
-   "first_seen": "2026-12-15",
-   "posted": "2026-12-19",
-   "category": "SDE"
-  },
-  {
-   "company": "Capital One",
-   "logo": "logos/capitalone.com.png",
-   "title": "Intern, Backend Software Engineer - Team Customer Acquisitions App Experience - Summer 2027",
-   "location": "Toronto, ON",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201",
-   "first_seen": "2026-12-15",
-   "posted": "2026-12-19",
-   "category": "SDE"
-  },
-  {
    "company": "NVIDIA",
    "logo": "logos/nvidia.com.png",
    "title": "New Grad: Developer Technology Engineer, AI (Master's)",
@@ -588,6 +578,26 @@
    "location": "San Francisco, CA",
    "url": "https://jobs.lever.co/multiplylabs/09a94738-a6cc-443a-82c3-b878d0e1d198",
    "first_seen": "2026-12-17",
+   "posted": "2026-12-18",
+   "category": "SDE"
+  },
+  {
+   "company": "Capital One",
+   "logo": "logos/capitalone.com.png",
+   "title": "Intern, Full Stack Software Engineer - Team Integrated Storefront - Summer 2027",
+   "location": "Toronto, ON",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266",
+   "first_seen": "2026-12-15",
+   "posted": "2026-12-18",
+   "category": "SDE"
+  },
+  {
+   "company": "Capital One",
+   "logo": "logos/capitalone.com.png",
+   "title": "Intern, Backend Software Engineer - Team Customer Acquisitions App Experience - Summer 2027",
+   "location": "Toronto, ON",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201",
+   "first_seen": "2026-12-15",
    "posted": "2026-12-18",
    "category": "SDE"
   },
@@ -1347,6 +1357,16 @@
    "location": "New York, NY; Atlanta, GA",
    "url": "https://go.vansh.nyc/20H",
    "first_seen": "2026-12-15",
+   "posted": "2026-12-15",
+   "category": "SDE"
+  },
+  {
+   "company": "CrowdStrike",
+   "logo": "logos/crowdstrike.com.png",
+   "title": "Software Development Engineer in Test - Agentic Automation (Remote, CAN)",
+   "location": "Canada - Remote AB; Canada - Remote ON; Canada - Remote NS; Canada - Remote NB; Canada - Remote BC; Canada - Remote, MB",
+   "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/CrowdStrikeCareers/job/Canada---Remote-AB/Software-Development-Engineer-in-Test---Agentic-Automation--Remote--CAN-_R30708",
+   "first_seen": "2026-11-02",
    "posted": "2026-12-15",
    "category": "SDE"
   },
@@ -2665,6 +2685,16 @@
    "first_seen": "2026-12-03",
    "posted": "2026-12-03",
    "category": "SDE"
+  },
+  {
+   "company": "NVIDIA",
+   "logo": "logos/nvidia.com.png",
+   "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
+   "location": "Canada, Toronto; Canada, Remote",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447",
+   "first_seen": "2026-12-04",
+   "posted": "2026-12-02",
+   "category": "AI/ML"
   },
   {
    "company": "Microsoft",
