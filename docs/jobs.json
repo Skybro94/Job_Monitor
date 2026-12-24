@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-24 02:57 UTC",
- "count": 623,
+ "generated_at": "2026-12-24 10:06 UTC",
+ "count": 625,
  "stats": {
   "sources": 180,
   "ats": 27,
-  "responded": 142
+  "responded": 141
  },
  "jobs": [
   {
@@ -120,6 +120,26 @@
    "first_seen": "2026-12-23",
    "posted": "2026-12-23",
    "category": "AI/ML"
+  },
+  {
+   "company": "Cisco",
+   "logo": "logos/cisco.com.png",
+   "title": "Software Developer - Meraki Dashboard - Backend (Remote)",
+   "location": "Montreal, Quebec, Canada",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Montreal-Quebec-Canada/Software-Developer---Meraki-Dashboard---Backend--Remote-_2035357-1",
+   "first_seen": "2026-12-23",
+   "posted": "2026-12-23",
+   "category": "SDE"
+  },
+  {
+   "company": "Cisco",
+   "logo": "logos/cisco.com.png",
+   "title": "Software Developer - Meraki Dashboard - Agentic Ops (Hybrid)",
+   "location": "Kanata, Ontario, Canada",
+   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Kanata-Ontario-Canada/Software-Developer---Meraki-Dashboard---Agentic-Ops--Hybrid-_2035358-1",
+   "first_seen": "2026-12-23",
+   "posted": "2026-12-23",
+   "category": "SDE"
   },
   {
    "company": "Censys",
@@ -2220,15 +2240,6 @@
    "category": "SDE"
   },
   {
-   "company": "AgentDynamics",
-   "title": "Forward Deployed Software Engineer – Early Career",
-   "location": "SF",
-   "url": "https://jobs.ashbyhq.com/agentdynamics/b96f5d3b-7c7d-4715-b2c5-bddc32e9f346/application?embed=true",
-   "first_seen": "2026-12-10",
-   "posted": "2026-12-10",
-   "category": "SDE"
-  },
-  {
    "company": "Bitdeer",
    "title": "AI & Cloud Infra Software Engineer - Fresh Grad",
    "location": "Austin, TX +2",
@@ -3278,6 +3289,16 @@
    "category": "Security"
   },
   {
+   "company": "Snap",
+   "logo": "logos/snap.com.png",
+   "title": "Software Engineer, Backend, Level 5, Bitmoji (1 year fixed term)",
+   "location": "Toronto, Canada",
+   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Toronto-Canada/Software-Engineer--Backend--Level-5--Bitmoji--1-year-fixed-term-_R0047606-1",
+   "first_seen": "2026-12-02",
+   "posted": "2026-11-29",
+   "category": "SDE"
+  },
+  {
    "company": "Rivet Industries",
    "title": "Software Engineer New Grad - XR Team",
    "location": "Bellevue, WA",
@@ -3641,15 +3662,6 @@
    "category": "Security"
   },
   {
-   "company": "Serko",
-   "title": "Software Engineer 1",
-   "location": "Seattle, WA",
-   "url": "https://apply.workable.com/serko-ltd/j/2BD3D4F4DE/apply",
-   "first_seen": "2026-11-24",
-   "posted": "2026-11-24",
-   "category": "SDE"
-  },
-  {
    "company": "PayPal",
    "logo": "logos/paypal.com.png",
    "title": "New Grad 2027: Software Engineer",
@@ -3717,6 +3729,16 @@
    "url": "https://apply.workable.com/valsoft-corp/j/B861A5DF14/",
    "first_seen": "2026-10-13",
    "posted": "2026-11-24",
+   "category": "SDE"
+  },
+  {
+   "company": "Snap",
+   "logo": "logos/snap.com.png",
+   "title": "Software Engineer, Android, Level 4 Bitmoji",
+   "location": "Toronto, Canada",
+   "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Toronto-Canada/Software-Engineer--Android--Level-4_R0047083-1",
+   "first_seen": "2026-10-06",
+   "posted": "2026-11-23",
    "category": "SDE"
   },
   {
