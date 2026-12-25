@@ -1069,14 +1069,14 @@
 },
 {
 "date": "2026-12-25",
-"total": 619,
-"ca": 377,
+"total": 553,
+"ca": 311,
 "by": {
-"SDE": 438,
-"Other": 29,
-"AI/ML": 74,
-"Security": 33,
-"Research": 45
+"SDE": 419,
+"Other": 28,
+"AI/ML": 60,
+"Security": 27,
+"Research": 19
 }
 }
 ]

@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-25 09:37 UTC",
- "count": 619,
+ "generated_at": "2026-12-25 16:56 UTC",
+ "count": 553,
  "stats": {
   "sources": 180,
   "ats": 27,
-  "responded": 142
+  "responded": 144
  },
  "jobs": [
   {
@@ -122,6 +122,15 @@
    "category": "SDE"
   },
   {
+   "company": "BDO Canada",
+   "title": "New Grad: Business Analyst, Data & Analytics",
+   "location": "Toronto, Canada; Calgary, Canada; Oakville, Canada; Ottawa, Canada; Vancouver, Canada; Halifax Regional Municipality, Canada",
+   "url": "https://go.vansh.nyc/29s",
+   "first_seen": "2026-12-25",
+   "posted": "2026-12-23",
+   "category": "Other"
+  },
+  {
    "company": "Tailscale",
    "logo": "logos/tailscale.com.png",
    "title": "Software Engineer, Infrastructure & Tooling",
@@ -222,16 +231,6 @@
    "title": "Software Developer - Meraki Dashboard - Backend (Remote)",
    "location": "Montreal, Quebec, Canada",
    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Montreal-Quebec-Canada/Software-Developer---Meraki-Dashboard---Backend--Remote-_2035357-1",
-   "first_seen": "2026-12-23",
-   "posted": "2026-12-23",
-   "category": "SDE"
-  },
-  {
-   "company": "Cisco",
-   "logo": "logos/cisco.com.png",
-   "title": "Software Developer - Meraki Dashboard - Agentic Ops (Hybrid)",
-   "location": "Kanata, Ontario, Canada",
-   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Kanata-Ontario-Canada/Software-Developer---Meraki-Dashboard---Agentic-Ops--Hybrid-_2035358-1",
    "first_seen": "2026-12-23",
    "posted": "2026-12-23",
    "category": "SDE"
@@ -2585,16 +2584,6 @@
    "category": "SDE"
   },
   {
-   "company": "BlackBerry",
-   "logo": "logos/blackberry.com.png",
-   "title": "QNX Cybersecurity Analyst",
-   "location": "Ottawa, Ontario",
-   "url": "https://bb.wd3.myworkdayjobs.com/en-US/BlackBerry/job/Ottawa-Ontario/QNX-Cybersecurity-Analyst_20260355-2",
-   "first_seen": "2026-12-09",
-   "posted": "2026-12-07",
-   "category": "Security"
-  },
-  {
    "company": "Astera Labs",
    "logo": "logos/asteralabs.com.png",
    "title": "New Grad 2027: Platform Software Diagnostics Engineer",
@@ -2960,36 +2949,6 @@
    "first_seen": "2026-12-03",
    "posted": "2026-12-03",
    "category": "SDE"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Researcher - Machine Learning",
-   "location": "Montréal , Quebec, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/researcher-machine-learning-6",
-   "first_seen": "2026-12-03",
-   "posted": "2026-12-03",
-   "category": "AI/ML"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Researcher - Embodied AI",
-   "location": "Montréal , Quebec, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/researcher-embodied-ai-5",
-   "first_seen": "2026-12-03",
-   "posted": "2026-12-03",
-   "category": "Research"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Researcher - AI Agent",
-   "location": "Montréal , Quebec, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/researcher-ai-agent-1",
-   "first_seen": "2026-12-03",
-   "posted": "2026-12-03",
-   "category": "AI/ML"
   },
   {
    "company": "Composio",
@@ -3569,15 +3528,6 @@
    "category": "SDE"
   },
   {
-   "company": "Wonderbrands",
-   "title": "New Grad: Growth Intelligence Analyst",
-   "location": "Etobicoke, Canada",
-   "url": "https://go.vansh.nyc/1Je",
-   "first_seen": "2026-11-25",
-   "posted": "2026-11-25",
-   "category": "Other"
-  },
-  {
    "company": "VersaFile",
    "logo": "logos/versafile.com.png",
    "title": "Full Stack SAP Developer ",
@@ -3594,16 +3544,6 @@
    "first_seen": "2026-11-25",
    "posted": "2026-11-25",
    "category": "SDE"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Engineer - AI Security",
-   "location": "Vancouver, British Columbia, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/engineer-ai-security",
-   "first_seen": "2026-11-25",
-   "posted": "2026-11-25",
-   "category": "Security"
   },
   {
    "company": "Google",
@@ -3658,16 +3598,6 @@
    "title": "NX CAD application engineer",
    "location": "Montreal, QC, Canada",
    "url": "https://jobs.ashbyhq.com/maya-htt/76048989-c135-4a31-b967-4cc4dee3e169",
-   "first_seen": "2026-11-24",
-   "posted": "2026-11-24",
-   "category": "SDE"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Engineer - AI-Driven Software & Automation",
-   "location": "Markham, Ontario, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/engineer-ai-driven-software-automation-3",
    "first_seen": "2026-11-24",
    "posted": "2026-11-24",
    "category": "SDE"
@@ -3823,16 +3753,6 @@
    "category": "SDE"
   },
   {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "AI Researcher - Computer Vision & Neural Rendering",
-   "location": "Edmonton, Alberta, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/ai-researcher-computer-vision-neural-rendering",
-   "first_seen": "2026-11-17",
-   "posted": "2026-11-17",
-   "category": "Research"
-  },
-  {
    "company": "Fortinet",
    "logo": "logos/fortinet.com.png",
    "title": "Embedded Software Developer",
@@ -3891,16 +3811,6 @@
    "first_seen": "2026-11-12",
    "posted": "2026-11-12",
    "category": "SDE"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Researcher - Embodied AI",
-   "location": "Edmonton, Alberta, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/researcher-embodied-ai-4",
-   "first_seen": "2026-11-12",
-   "posted": "2026-11-12",
-   "category": "Research"
   },
   {
    "company": "General Dynamics Mission Systems Canada",
@@ -4141,16 +4051,6 @@
    "category": "SDE"
   },
   {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Hardware & Embedded Systems Engineer - AI-Edge Devices",
-   "location": "Markham, Ontario, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/hardware-embedded-systems-engineer-ai-edge-devices",
-   "first_seen": "2026-10-27",
-   "posted": "2026-10-27",
-   "category": "SDE"
-  },
-  {
    "company": "Genetec",
    "logo": "logos/genetec.com.png",
    "title": "Testeur(euse) logiciel / Software Tester - Appliances Platform (Edge OS)",
@@ -4176,16 +4076,6 @@
    "title": "GTM Engineer",
    "location": "United States/Canada",
    "url": "https://jobs.ashbyhq.com/joinpogo/f1ce7a4b-ad61-48d7-afc7-0088da404b81",
-   "first_seen": "2026-10-22",
-   "posted": "2026-10-22",
-   "category": "SDE"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "IT Product Engineer - HRIS",
-   "location": "Markham, Ontario, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/it-product-engineer-hris",
    "first_seen": "2026-10-22",
    "posted": "2026-10-22",
    "category": "SDE"
@@ -4279,16 +4169,6 @@
    "first_seen": "2026-10-16",
    "posted": "2026-10-15",
    "category": "SDE"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Researcher - Technology Strategist - Physical AI",
-   "location": "Montréal , Quebec, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/researcher-technology-strategist-physical-ai",
-   "first_seen": "2026-10-15",
-   "posted": "2026-10-15",
-   "category": "Research"
   },
   {
    "company": "Genetec",
@@ -4395,16 +4275,6 @@
    "category": "SDE"
   },
   {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Researcher – Web Agent",
-   "location": "Markham, Ontario, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/researcher-web-agent",
-   "first_seen": "2026-10-06",
-   "posted": "2026-10-06",
-   "category": "Research"
-  },
-  {
    "company": "Lyft",
    "logo": "logos/lyft.com.png",
    "title": "Hardware Field Quality Engineer Intern (Summer 2027)",
@@ -4412,16 +4282,6 @@
    "url": "https://app.careerpuck.com/job-board/lyft/job/8862215002?gh_jid=8862215002",
    "first_seen": "2026-10-02",
    "posted": "2026-10-02",
-   "category": "SDE"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Technology Planning Engineer",
-   "location": "Markham, Ontario, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/technology-planning-engineer",
-   "first_seen": "2026-10-02",
-   "posted": "2026-10-01",
    "category": "SDE"
   },
   {
@@ -4503,16 +4363,6 @@
    "first_seen": "2026-09-29",
    "posted": "2026-09-28",
    "category": "SDE"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Researcher – Agent Platform R&D",
-   "location": "Markham, Ontario, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/researcher-agent-platform-rd",
-   "first_seen": "2026-09-24",
-   "posted": "2026-09-24",
-   "category": "Research"
   },
   {
    "company": "Perplexity",
@@ -4633,16 +4483,6 @@
    "category": "SDE"
   },
   {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Engineer - Physical Layer",
-   "location": "Ottawa, Ontario, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/engineer-physical-layer",
-   "first_seen": "2026-09-15",
-   "posted": "2026-09-15",
-   "category": "SDE"
-  },
-  {
    "company": "Google DeepMind",
    "logo": "logos/deepmind.google.png",
    "title": "Student Researcher, BS/MS, Winter-Summer 2027",
@@ -4731,16 +4571,6 @@
    "category": "AI/ML"
   },
   {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Engineer - 6G RF Packaging",
-   "location": "Ottawa, Ontario, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/engineer-6g-rf-packaging",
-   "first_seen": "2026-09-11",
-   "posted": "2026-09-11",
-   "category": "SDE"
-  },
-  {
    "company": "Tailscale",
    "logo": "logos/tailscale.com.png",
    "title": "Software Engineer, Networking (Dataplane)",
@@ -4751,16 +4581,6 @@
    "category": "SDE"
   },
   {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Researcher - Physical AI",
-   "location": "Markham, Ontario, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/researcher-physical-ai",
-   "first_seen": "2026-09-10",
-   "posted": "2026-09-10",
-   "category": "Research"
-  },
-  {
    "company": "Amazon",
    "logo": "logos/amazon.com.png",
    "title": "Software Development Engineer Intern, ROBOTICS - 2027",
@@ -4769,16 +4589,6 @@
    "first_seen": "2026-09-15",
    "posted": "2026-09-09",
    "category": "SDE"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Researcher-AI Agents",
-   "location": "Markham, Ontario, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/researcher-ai-agents-3",
-   "first_seen": "2026-09-09",
-   "posted": "2026-09-09",
-   "category": "Research"
   },
   {
    "company": "Apple",
@@ -4808,26 +4618,6 @@
    "url": "https://job-boards.greenhouse.io/doordashcanada/jobs/8176003",
    "first_seen": "2026-09-17",
    "posted": "2026-09-04",
-   "category": "SDE"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Researcher - Video Generation & 3D Computer Vision",
-   "location": "Markham, Ontario, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/researcher-video-generation-3d-computer-vision-1",
-   "first_seen": "2026-09-03",
-   "posted": "2026-09-03",
-   "category": "Research"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Engineer - RF & Antenna",
-   "location": "Ottawa, Ontario, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/engineer-rf-antenna",
-   "first_seen": "2026-09-02",
-   "posted": "2026-09-02",
    "category": "SDE"
   },
   {
@@ -4941,46 +4731,6 @@
    "category": "SDE"
   },
   {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Researcher - Supercharging Converter",
-   "location": "Montréal , Quebec, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/researcher-supercharging-converter-3",
-   "first_seen": "2026-09-01",
-   "posted": "2026-08-21",
-   "category": "Research"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Researcher - Power System and Grid Interconnection",
-   "location": "Montréal , Quebec, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/researcher-power-system-and-grid-interconnection-1",
-   "first_seen": "2026-09-01",
-   "posted": "2026-08-21",
-   "category": "Research"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Developer - Power System Simulation Model",
-   "location": "Montréal , Quebec, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/developer-power-system-simulation-model-1",
-   "first_seen": "2026-09-01",
-   "posted": "2026-08-21",
-   "category": "SDE"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Researcher – Computer Vision & Human-Centered AI",
-   "location": "Markham, Ontario, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/researcher-computer-vision-human-centered-ai",
-   "first_seen": "2026-09-01",
-   "posted": "2026-08-18",
-   "category": "Research"
-  },
-  {
    "company": "Genetec",
    "logo": "logos/genetec.com.png",
    "title": "Développeur(euse) logiciel / Software Developer - Access Control SaaS",
@@ -5009,16 +4759,6 @@
    "first_seen": "2026-10-13",
    "posted": "2026-08-10",
    "category": "SDE"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Researcher - Speech & Acoustic AI",
-   "location": "Markham, Ontario, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/researcher-speech-acoustic-ai",
-   "first_seen": "2026-09-01",
-   "posted": "2026-08-10",
-   "category": "Research"
   },
   {
    "company": "Feathery",
@@ -5061,26 +4801,6 @@
    "category": "SDE"
   },
   {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "AI Computing Engineer – AI System Architecture",
-   "location": "Edmonton, Alberta, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/ai-computing-engineer-ai-system-architecture",
-   "first_seen": "2026-09-01",
-   "posted": "2026-08-04",
-   "category": "AI/ML"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Research Engineer - AI Workload & Systems",
-   "location": "Markham, Ontario, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/research-engineer-ai-workload-systems",
-   "first_seen": "2026-09-01",
-   "posted": "2026-07-30",
-   "category": "AI/ML"
-  },
-  {
    "company": "Genetec",
    "logo": "logos/genetec.com.png",
    "title": "Testeur(euse) logiciel / Software Tester - Digital Information",
@@ -5108,36 +4828,6 @@
    "url": "https://jobs.lever.co/pointclickcare/56e13d29-7f5e-4c80-b9cf-8f12a17db1a0",
    "first_seen": "2026-10-13",
    "posted": "2026-07-21",
-   "category": "SDE"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Research Engineer - AI Data Security",
-   "location": "Waterloo, Ontario, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/research-engineer-ai-data-security",
-   "first_seen": "2026-09-01",
-   "posted": "2026-07-21",
-   "category": "Security"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Researcher - Procedural Graphics",
-   "location": "Vancouver, British Columbia, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/researcher-procedural-graphics",
-   "first_seen": "2026-09-01",
-   "posted": "2026-07-20",
-   "category": "Research"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Engineer - Optical Systems",
-   "location": "Ottawa, Ontario, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/engineer-optical-systems-1",
-   "first_seen": "2026-09-01",
-   "posted": "2026-07-20",
    "category": "SDE"
   },
   {
@@ -5181,56 +4871,6 @@
    "category": "AI/ML"
   },
   {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Engineer - KHRONOS Standard",
-   "location": "Vancouver, British Columbia, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/engineer-khronos-standard",
-   "first_seen": "2026-09-01",
-   "posted": "2026-07-07",
-   "category": "SDE"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Power System Analyst",
-   "location": "Montréal , Quebec, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/power-system-analyst-1",
-   "first_seen": "2026-09-01",
-   "posted": "2026-07-02",
-   "category": "Other"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Researcher – Human-Computer Interaction",
-   "location": "Markham, Ontario, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/researcher-human-computer-interaction",
-   "first_seen": "2026-09-01",
-   "posted": "2026-06-22",
-   "category": "Research"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Research Engineer – Multimodal AI & Interaction",
-   "location": "Markham, Ontario, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/research-engineer-multimodal-ai-interaction",
-   "first_seen": "2026-09-01",
-   "posted": "2026-06-22",
-   "category": "AI/ML"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Engineer - Optical Communication Systems (Test, Modeling & Sensing)",
-   "location": "Ottawa, Ontario, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/engineer-optical-communication-systems-test-modeling-sensing",
-   "first_seen": "2026-09-01",
-   "posted": "2026-06-15",
-   "category": "SDE"
-  },
-  {
    "company": "DRW",
    "logo": "logos/drw.com.png",
    "title": "Machine Learning Developer",
@@ -5249,36 +4889,6 @@
    "first_seen": "2026-10-13",
    "posted": "2026-06-08",
    "category": "SDE"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Research Engineer - LLM Training & Alignment Systems",
-   "location": "Kingston, Ontario, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/research-engineer-llm-training-alignment-systems",
-   "first_seen": "2026-09-01",
-   "posted": "2026-06-03",
-   "category": "AI/ML"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Research Engineer - Agentic Software Systems Engineering",
-   "location": "Markham, Ontario, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/research-engineer-agentic-software-systems-engineering",
-   "first_seen": "2026-09-01",
-   "posted": "2026-06-03",
-   "category": "Research"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Researcher – Agentic Interaction Engineering",
-   "location": "Markham, Ontario, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/researcher-agentic-interaction-engineering",
-   "first_seen": "2026-09-01",
-   "posted": "2026-06-01",
-   "category": "Research"
   },
   {
    "company": "ShyftLabs",
@@ -5309,16 +4919,6 @@
    "first_seen": "2026-09-21",
    "posted": "2026-05-26",
    "category": "SDE"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Researcher - AI Computing System",
-   "location": "Vancouver, British Columbia, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/researcher-ai-computing-system-3",
-   "first_seen": "2026-09-01",
-   "posted": "2026-05-25",
-   "category": "AI/ML"
   },
   {
    "company": "ShyftLabs",
@@ -5381,36 +4981,6 @@
    "category": "SDE"
   },
   {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Machine Learning Researcher -LLM Agents & Efficient Deep Learning",
-   "location": "Montréal , Quebec, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/machine-learning-researcher-llm-agents-efficient-deep-learning",
-   "first_seen": "2026-09-01",
-   "posted": "2026-05-05",
-   "category": "AI/ML"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "AI Software Developer - Smart Grid",
-   "location": "Montréal , Quebec, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/ai-software-developer-smart-grid",
-   "first_seen": "2026-09-01",
-   "posted": "2026-05-01",
-   "category": "SDE"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Researcher - AI Computing System",
-   "location": "Vancouver, British Columbia, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/researcher-ai-computing-system-4",
-   "first_seen": "2026-09-01",
-   "posted": "2026-04-27",
-   "category": "AI/ML"
-  },
-  {
    "company": "Anthropic",
    "logo": "logos/anthropic.com.png",
    "title": "Anthropic Fellows Program, The Anthropic Institute (Economics & Policy)",
@@ -5438,26 +5008,6 @@
    "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22743",
    "first_seen": "2026-09-01",
    "posted": "2026-04-22",
-   "category": "SDE"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Applied AI Researcher – Multimodal Intelligence",
-   "location": "Markham, Ontario, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/applied-ai-researcher-multimodal-intelligence",
-   "first_seen": "2026-09-01",
-   "posted": "2026-04-16",
-   "category": "AI/ML"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Engineer - Computer Graphics",
-   "location": "Vancouver, British Columbia, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/engineer-computer-graphics",
-   "first_seen": "2026-09-01",
-   "posted": "2026-04-15",
    "category": "SDE"
   },
   {
@@ -5491,16 +5041,6 @@
    "category": "Security"
   },
   {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Engineer - ML & RL",
-   "location": "Edmonton, Alberta, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/engineer-ml-rl",
-   "first_seen": "2026-09-01",
-   "posted": "2026-04-09",
-   "category": "AI/ML"
-  },
-  {
    "company": "Fortinet",
    "logo": "logos/fortinet.com.png",
    "title": "Software Developer",
@@ -5509,16 +5049,6 @@
    "first_seen": "2026-09-01",
    "posted": "2026-04-08",
    "category": "SDE"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Researcher – 3D Computer Vision and Generative Modeling",
-   "location": "Markham, Ontario, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/researcher-3d-computer-vision-and-generative-modeling",
-   "first_seen": "2026-09-03",
-   "posted": "2026-04-06",
-   "category": "Research"
   },
   {
    "company": "Genetec",
@@ -5621,16 +5151,6 @@
    "category": "SDE"
   },
   {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "System Security Research Engineer – OS and Device Protection",
-   "location": "Markham, Ontario, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/system-security-research-engineer-os-and-device-protection-3",
-   "first_seen": "2026-09-01",
-   "posted": "2026-03-06",
-   "category": "Security"
-  },
-  {
    "company": "2K",
    "logo": "logos/2k.com.png",
    "title": "Expert Online Services Software Engineer",
@@ -5668,16 +5188,6 @@
    "url": "https://apply.workable.com/genetec-inc/j/D5380E6C17/",
    "first_seen": "2026-10-13",
    "posted": "2026-03-02",
-   "category": "SDE"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Engineer - Agentic AI",
-   "location": "Ottawa, Ontario, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/engineer-agentic-ai",
-   "first_seen": "2026-09-01",
-   "posted": "2026-02-25",
    "category": "SDE"
   },
   {
@@ -5721,16 +5231,6 @@
    "category": "SDE"
   },
   {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Researcher – AI Security",
-   "location": "Vancouver, British Columbia, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/researcher-ai-security",
-   "first_seen": "2026-09-01",
-   "posted": "2026-02-06",
-   "category": "Security"
-  },
-  {
    "company": "Fortinet",
    "logo": "logos/fortinet.com.png",
    "title": "Software Developer",
@@ -5739,46 +5239,6 @@
    "first_seen": "2026-09-01",
    "posted": "2026-02-05",
    "category": "SDE"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Microgrid System Developer – Protection and Control",
-   "location": "Montréal , Quebec, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/microgrid-system-developer-protection-and-control",
-   "first_seen": "2026-09-01",
-   "posted": "2026-01-27",
-   "category": "SDE"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Researcher – Parallel Computing",
-   "location": "Vancouver, British Columbia, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/researcher-parallel-computing-1",
-   "first_seen": "2026-09-01",
-   "posted": "2026-01-19",
-   "category": "Research"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Security Researcher - Authentication and Authorization",
-   "location": "Waterloo, Ontario, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/security-researcher-authentication-and-authorization",
-   "first_seen": "2026-09-01",
-   "posted": "2026-01-16",
-   "category": "Security"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Researcher - LLMs",
-   "location": "Montréal , Quebec, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/researcher-llms-2",
-   "first_seen": "2026-09-01",
-   "posted": "2026-01-16",
-   "category": "AI/ML"
   },
   {
    "company": "Cerebras",
@@ -5801,16 +5261,6 @@
    "category": "SDE"
   },
   {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Power Communication Protocol Developer",
-   "location": "Montréal , Quebec, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/power-communication-protocol-developer",
-   "first_seen": "2026-09-01",
-   "posted": "2025-12-11",
-   "category": "SDE"
-  },
-  {
    "company": "Genetec",
    "logo": "logos/genetec.com.png",
    "title": "Développeur(euse) logiciel / Software Developer - Eventing",
@@ -5821,16 +5271,6 @@
    "category": "SDE"
   },
   {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Researcher - Reinforcement Learning",
-   "location": "Montréal , Quebec, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/researcher-reinforcement-learning-3",
-   "first_seen": "2026-09-01",
-   "posted": "2025-11-27",
-   "category": "Research"
-  },
-  {
    "company": "Stripe",
    "logo": "logos/stripe.com.png",
    "title": "Backend Engineer, Developer & End-user Experience Platform",
@@ -5838,66 +5278,6 @@
    "url": "https://stripe.com/jobs/search?gh_jid=7292520",
    "first_seen": "2026-10-14",
    "posted": "2025-11-06",
-   "category": "SDE"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Microgrid System Developer - Energy Management & Control",
-   "location": "Montréal , Quebec, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/microgrid-system-developer-energy-management-control",
-   "first_seen": "2026-09-01",
-   "posted": "2025-10-27",
-   "category": "SDE"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Researcher - Efficient Architecture for LLMs",
-   "location": "Montréal , Quebec, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/researcher-efficient-architecture-for-llms",
-   "first_seen": "2026-09-01",
-   "posted": "2025-09-03",
-   "category": "AI/ML"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Researcher - Graphic Rendering",
-   "location": "Edmonton, Alberta, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/intern-researcher-graphic-rendering-2-3",
-   "first_seen": "2026-09-01",
-   "posted": "2025-07-15",
-   "category": "Research"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Researcher – Computer Vision and Multimodal Foundation Models",
-   "location": "Markham, Ontario, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/researcher-computer-vision-and-multimodal-foundation-models",
-   "first_seen": "2026-09-01",
-   "posted": "2025-07-07",
-   "category": "Research"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Researcher - AI",
-   "location": "Edmonton, Alberta, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/researcher-ai-erc",
-   "first_seen": "2026-09-01",
-   "posted": "2025-06-17",
-   "category": "Research"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Compiler Engineer",
-   "location": "Markham, Ontario, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/compiler-engineer-2-16",
-   "first_seen": "2026-09-01",
-   "posted": "2025-06-16",
    "category": "SDE"
   },
   {
@@ -5919,36 +5299,6 @@
    "first_seen": "2026-10-13",
    "posted": "2025-06-03",
    "category": "SDE"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Researcher - Technology Strategist",
-   "location": "Markham, Ontario, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/intern-technology-researcher-2-4",
-   "first_seen": "2026-09-01",
-   "posted": "2025-04-29",
-   "category": "Research"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Researcher – Computer Vision and Autonomous Driving",
-   "location": "Markham, Ontario, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/researcher-3d-vision-and-autonomous-driving-2-3",
-   "first_seen": "2026-09-01",
-   "posted": "2025-04-11",
-   "category": "Research"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Researcher – 3D Vision and Autonomous Driving",
-   "location": "Markham, Ontario, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/researcher-3d-vision-and-autonomous-driving-1",
-   "first_seen": "2026-09-01",
-   "posted": "2025-02-07",
-   "category": "Research"
   },
   {
    "company": "Ample Insight",
@@ -5999,16 +5349,6 @@
    "first_seen": "2026-10-29",
    "posted": "2024-01-22",
    "category": "SDE"
-  },
-  {
-   "company": "Huawei",
-   "logo": "logos/huawei.com.png",
-   "title": "Researcher - Technical Insight and Planning (AI/ML)",
-   "location": "Vancouver, British Columbia, Canada",
-   "url": "https://huaweicanada.recruitee.com/o/technical-planning",
-   "first_seen": "2026-09-01",
-   "posted": "2023-12-15",
-   "category": "AI/ML"
   },
   {
    "company": "Databricks",
