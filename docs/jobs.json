@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-26 02:14 UTC",
- "count": 624,
+ "generated_at": "2026-12-26 08:48 UTC",
+ "count": 572,
  "stats": {
   "sources": 180,
   "ats": 27,
-  "responded": 145
+  "responded": 135
  },
  "jobs": [
   {
@@ -321,16 +321,6 @@
    "category": "SDE"
   },
   {
-   "company": "Cisco",
-   "logo": "logos/cisco.com.png",
-   "title": "Software Developer - Meraki Dashboard - Agentic Ops (Hybrid)",
-   "location": "Kanata, Ontario, Canada",
-   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Kanata-Ontario-Canada/Software-Developer---Meraki-Dashboard---Agentic-Ops--Hybrid-_2035358-1",
-   "first_seen": "2026-12-23",
-   "posted": "2026-12-23",
-   "category": "SDE"
-  },
-  {
    "company": "Censys",
    "logo": "logos/censys.com.jpg",
    "title": "Offensive Security Engineer",
@@ -428,16 +418,6 @@
    "title": "Software Engineer - Observability",
    "location": "Toronto, Canada",
    "url": "https://ebay.wd5.myworkdayjobs.com/apply/job/Toronto/Software-Engineer---Observability_R0077656",
-   "first_seen": "2026-12-22",
-   "posted": "2026-12-22",
-   "category": "SDE"
-  },
-  {
-   "company": "Valsoft Corporation",
-   "logo": "logos/valsoftcorp.com.png",
-   "title": "Head of Engineering",
-   "location": "Remote; Canada",
-   "url": "https://apply.workable.com/valsoft-corp/j/84EEF0720C/",
    "first_seen": "2026-12-22",
    "posted": "2026-12-22",
    "category": "SDE"
@@ -1189,16 +1169,6 @@
    "title": "Software Developer",
    "location": "Burnaby, BC, Canada",
    "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25461",
-   "first_seen": "2026-12-17",
-   "posted": "2026-12-17",
-   "category": "SDE"
-  },
-  {
-   "company": "Financeit",
-   "logo": "logos/financeit.io.png",
-   "title": "Analytics Engineer",
-   "location": "Toronto, Ontario, Canada",
-   "url": "https://apply.workable.com/financeit/j/DBD568EE1E/",
    "first_seen": "2026-12-17",
    "posted": "2026-12-17",
    "category": "SDE"
@@ -1958,16 +1928,6 @@
    "category": "SDE"
   },
   {
-   "company": "Valsoft Corporation",
-   "logo": "logos/valsoftcorp.com.png",
-   "title": "Full Stack Developer (Winnipeg, MB Hybrid)",
-   "location": "Winnipeg, Manitoba, Canada",
-   "url": "https://apply.workable.com/valsoft-corp/j/DB50D786BF/",
-   "first_seen": "2026-10-13",
-   "posted": "2026-12-14",
-   "category": "SDE"
-  },
-  {
    "company": "Deloitte",
    "title": "New Grad 2027: AI & Data, Data Modernization & Migration (DMM)",
    "location": "H3B, Canada",
@@ -2667,16 +2627,6 @@
    "category": "Research"
   },
   {
-   "company": "BlackBerry",
-   "logo": "logos/blackberry.com.png",
-   "title": "QNX Cybersecurity Analyst",
-   "location": "Ottawa, Ontario",
-   "url": "https://bb.wd3.myworkdayjobs.com/en-US/BlackBerry/job/Ottawa-Ontario/QNX-Cybersecurity-Analyst_20260355-2",
-   "first_seen": "2026-12-09",
-   "posted": "2026-12-08",
-   "category": "Security"
-  },
-  {
    "company": "Amazon",
    "logo": "logos/amazon.com.png",
    "title": "Hardware Development Engineer LEO – Early Career",
@@ -3103,16 +3053,6 @@
    "category": "SDE"
   },
   {
-   "company": "NVIDIA",
-   "logo": "logos/nvidia.com.png",
-   "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
-   "location": "Canada, Toronto; Canada, Remote",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447",
-   "first_seen": "2026-12-04",
-   "posted": "2026-12-02",
-   "category": "AI/ML"
-  },
-  {
    "company": "Microsoft",
    "logo": "logos/microsoft.com.png",
    "title": "Software Engineer",
@@ -3291,16 +3231,6 @@
    "first_seen": "2026-12-02",
    "posted": "2026-12-01",
    "category": "SDE"
-  },
-  {
-   "company": "NVIDIA",
-   "logo": "logos/nvidia.com.png",
-   "title": "Deep Learning Software Engineering Intern - Summer 2027",
-   "location": "Canada, Toronto; Canada, Remote",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1",
-   "first_seen": "2026-12-02",
-   "posted": "2026-12-01",
-   "category": "AI/ML"
   },
   {
    "company": "Marvell",
@@ -3571,24 +3501,6 @@
    "category": "SDE"
   },
   {
-   "company": "Scout AI",
-   "title": "New Grad 2027: Software Engineer, Core Systems",
-   "location": "Sunnyvale, CA",
-   "url": "https://go.vansh.nyc/1K4",
-   "first_seen": "2026-11-26",
-   "posted": "2026-11-26",
-   "category": "SDE"
-  },
-  {
-   "company": "Scout AI",
-   "title": "New Grad 2027: AI Engineer, AI/ML and Agent Harnessing",
-   "location": "Sunnyvale, CA",
-   "url": "https://go.vansh.nyc/1K3",
-   "first_seen": "2026-11-26",
-   "posted": "2026-11-26",
-   "category": "AI/ML"
-  },
-  {
    "company": "Scotiabank",
    "logo": "logos/scotiabank.com.png",
    "title": "Software Engineer (Angular)",
@@ -3733,16 +3645,6 @@
    "category": "SDE"
   },
   {
-   "company": "Valsoft Corporation",
-   "logo": "logos/valsoftcorp.com.png",
-   "title": "Directeur·rice des produits et de l'ingénierie | Head of Product and Engineering",
-   "location": "Remote; Montreal, Quebec, Canada; Trois-Rivières, Quebec, Canada",
-   "url": "https://apply.workable.com/valsoft-corp/j/B861A5DF14/",
-   "first_seen": "2026-10-13",
-   "posted": "2026-11-24",
-   "category": "SDE"
-  },
-  {
    "company": "General Dynamics Mission Systems Canada",
    "logo": "logos/gdmissionsystems.com.png",
    "title": "Software Engineer – Defence & Sonar Systems  C++/Java",
@@ -3781,46 +3683,6 @@
    "first_seen": "2026-11-19",
    "posted": "2026-11-19",
    "category": "AI/ML"
-  },
-  {
-   "company": "Genetec",
-   "logo": "logos/genetec.com.png",
-   "title": "Développeur(euse) logiciel en test / Software Developer - SC Video Systems",
-   "location": "Montreal, Quebec, Canada",
-   "url": "https://apply.workable.com/genetec-inc/j/F8510CCBC0/",
-   "first_seen": "2026-10-13",
-   "posted": "2026-11-19",
-   "category": "SDE"
-  },
-  {
-   "company": "Genetec",
-   "logo": "logos/genetec.com.png",
-   "title": "Développeur(euse) logiciel / Software Developer - Platform Engineering",
-   "location": "Montreal, Quebec, Canada",
-   "url": "https://apply.workable.com/genetec-inc/j/9E30C0B877/",
-   "first_seen": "2026-10-13",
-   "posted": "2026-11-19",
-   "category": "SDE"
-  },
-  {
-   "company": "Genetec",
-   "logo": "logos/genetec.com.png",
-   "title": "Développeur(euse) logiciel / Software Developer - Edge OS",
-   "location": "Montreal, Quebec, Canada",
-   "url": "https://apply.workable.com/genetec-inc/j/4FC8BCB979/",
-   "first_seen": "2026-10-13",
-   "posted": "2026-11-19",
-   "category": "SDE"
-  },
-  {
-   "company": "Genetec",
-   "logo": "logos/genetec.com.png",
-   "title": "Développeur(euse) logiciel / Software Dev - Platform Engineering Genetec Login",
-   "location": "Montreal, Quebec, Canada",
-   "url": "https://apply.workable.com/genetec-inc/j/C8741B7796/",
-   "first_seen": "2026-10-13",
-   "posted": "2026-11-19",
-   "category": "SDE"
   },
   {
    "company": "Lyft",
@@ -3903,36 +3765,6 @@
    "category": "SDE"
   },
   {
-   "company": "Valsoft Corporation",
-   "logo": "logos/valsoftcorp.com.png",
-   "title": "Développeur(se) logiciel IA | AI Software Developer",
-   "location": "Montreal, Quebec, Canada",
-   "url": "https://apply.workable.com/valsoft-corp/j/EE42775BE3/",
-   "first_seen": "2026-11-12",
-   "posted": "2026-11-12",
-   "category": "AI/ML"
-  },
-  {
-   "company": "Valsoft Corporation",
-   "logo": "logos/valsoftcorp.com.png",
-   "title": "Directeur(trice) de l'ingénierie | Head of Engineering",
-   "location": "Montreal, Quebec, Canada",
-   "url": "https://apply.workable.com/valsoft-corp/j/AA924E8FEF/",
-   "first_seen": "2026-11-12",
-   "posted": "2026-11-12",
-   "category": "SDE"
-  },
-  {
-   "company": "Valsoft Corporation",
-   "logo": "logos/valsoftcorp.com.png",
-   "title": "AI Software Developer",
-   "location": "Remote; Canada; Philippines; Brazil",
-   "url": "https://apply.workable.com/valsoft-corp/j/26885E5E24/",
-   "first_seen": "2026-11-12",
-   "posted": "2026-11-12",
-   "category": "SDE"
-  },
-  {
    "company": "Huawei",
    "logo": "logos/huawei.com.png",
    "title": "Researcher - Embodied AI",
@@ -3973,26 +3805,6 @@
    "category": "SDE"
   },
   {
-   "company": "Valsoft Corporation",
-   "logo": "logos/valsoftcorp.com.png",
-   "title": "Développeur·se de produits IA | AI Product Developer",
-   "location": "Montreal, Quebec, Canada",
-   "url": "https://apply.workable.com/valsoft-corp/j/7D97A4C4CB/",
-   "first_seen": "2026-11-10",
-   "posted": "2026-11-10",
-   "category": "AI/ML"
-  },
-  {
-   "company": "Valsoft Corporation",
-   "logo": "logos/valsoftcorp.com.png",
-   "title": "AI Product Developer",
-   "location": "Remote; Canada",
-   "url": "https://apply.workable.com/valsoft-corp/j/7B2B6A4B56/",
-   "first_seen": "2026-11-10",
-   "posted": "2026-11-10",
-   "category": "SDE"
-  },
-  {
    "company": "1Password",
    "logo": "logos/1password.com.png",
    "title": "Security Engineer, GRC",
@@ -4019,16 +3831,6 @@
    "location": "Canada",
    "url": "https://jobs.ashbyhq.com/cohere/8f60b8e2-55b9-4258-a4cc-813273161f97",
    "first_seen": "2026-11-07",
-   "posted": "2026-11-06",
-   "category": "AI/ML"
-  },
-  {
-   "company": "Valsoft Corporation",
-   "logo": "logos/valsoftcorp.com.png",
-   "title": "Ingénieur.e IA I | AI Engineer I",
-   "location": "Saint-Laurent, Quebec, Canada",
-   "url": "https://apply.workable.com/valsoft-corp/j/D0C585CAB5/",
-   "first_seen": "2026-11-06",
    "posted": "2026-11-06",
    "category": "AI/ML"
   },
@@ -4082,16 +3884,6 @@
    "category": "Security"
   },
   {
-   "company": "Genetec",
-   "logo": "logos/genetec.com.png",
-   "title": "Développeur(euse) logiciel / Software Developer - C# / .NET / React",
-   "location": "Brossard, Quebec, Canada",
-   "url": "https://apply.workable.com/genetec-inc/j/B06F3A67C4/",
-   "first_seen": "2026-11-05",
-   "posted": "2026-11-05",
-   "category": "SDE"
-  },
-  {
    "company": "Robinhood",
    "logo": "logos/robinhood.com.png",
    "title": "Software Engineer, Crypto Expansion",
@@ -4110,16 +3902,6 @@
    "first_seen": "2026-10-31",
    "posted": "2026-10-31",
    "category": "SDE"
-  },
-  {
-   "company": "Genetec",
-   "logo": "logos/genetec.com.png",
-   "title": "Spécialiste en infrastructure nuage & DevOps / Cloud Infrastructure & DevOps",
-   "location": "Montreal, Quebec, Canada",
-   "url": "https://apply.workable.com/genetec-inc/j/4E4CF91CE8/",
-   "first_seen": "2026-10-30",
-   "posted": "2026-10-30",
-   "category": "Other"
   },
   {
    "company": "Evertz",
@@ -4161,41 +3943,11 @@
    "category": "SDE"
   },
   {
-   "company": "Genetec",
-   "logo": "logos/genetec.com.png",
-   "title": "Développeur(euse) logiciel / Software Developer - Clearance",
-   "location": "Montreal, Quebec, Canada",
-   "url": "https://apply.workable.com/genetec-inc/j/ED58D548F4/",
-   "first_seen": "2026-10-13",
-   "posted": "2026-10-28",
-   "category": "SDE"
-  },
-  {
-   "company": "Genetec",
-   "logo": "logos/genetec.com.png",
-   "title": "Développeur(euse) logiciel / Software Developer - C#/.NET",
-   "location": "Montreal, Canada",
-   "url": "https://apply.workable.com/genetec-inc/j/90086828F5/",
-   "first_seen": "2026-10-13",
-   "posted": "2026-10-28",
-   "category": "SDE"
-  },
-  {
    "company": "Huawei",
    "logo": "logos/huawei.com.png",
    "title": "Hardware & Embedded Systems Engineer - AI-Edge Devices",
    "location": "Markham, Ontario, Canada",
    "url": "https://huaweicanada.recruitee.com/o/hardware-embedded-systems-engineer-ai-edge-devices",
-   "first_seen": "2026-10-27",
-   "posted": "2026-10-27",
-   "category": "SDE"
-  },
-  {
-   "company": "Genetec",
-   "logo": "logos/genetec.com.png",
-   "title": "Testeur(euse) logiciel / Software Tester - Appliances Platform (Edge OS)",
-   "location": "Montreal, Quebec, Canada",
-   "url": "https://apply.workable.com/genetec-inc/j/2ED755C0F1/",
    "first_seen": "2026-10-27",
    "posted": "2026-10-27",
    "category": "SDE"
@@ -4281,16 +4033,6 @@
    "category": "SDE"
   },
   {
-   "company": "Valsoft Corporation",
-   "logo": "logos/valsoftcorp.com.png",
-   "title": "Head of Engineering",
-   "location": "Remote; Canada",
-   "url": "https://apply.workable.com/valsoft-corp/j/291E551AF4/",
-   "first_seen": "2026-12-10",
-   "posted": "2026-10-19",
-   "category": "SDE"
-  },
-  {
    "company": "Promise Robotics",
    "logo": "logos/promiserobotics.com.png",
    "title": "Robotics and Control Support Engineer",
@@ -4329,16 +4071,6 @@
    "first_seen": "2026-10-15",
    "posted": "2026-10-15",
    "category": "Research"
-  },
-  {
-   "company": "Genetec",
-   "logo": "logos/genetec.com.png",
-   "title": "Analyste de données BI / BI Data Analyst",
-   "location": "Montreal, Quebec, Canada",
-   "url": "https://apply.workable.com/genetec-inc/j/46B2AEBF55/",
-   "first_seen": "2026-10-14",
-   "posted": "2026-10-14",
-   "category": "Other"
   },
   {
    "company": "dcbel Inc",
@@ -4475,16 +4207,6 @@
    "category": "SDE"
   },
   {
-   "company": "Valsoft Corporation",
-   "logo": "logos/valsoftcorp.com.png",
-   "title": "Full Stack Developer",
-   "location": "Remote; Ontario, Canada; British Columbia, Canada; Alberta, Canada; Nova Scotia, Canada; New Brunswick, Canada; Saskatchewan, Canada",
-   "url": "https://apply.workable.com/valsoft-corp/j/23BE5BB9A0/",
-   "first_seen": "2026-10-13",
-   "posted": "2026-09-30",
-   "category": "SDE"
-  },
-  {
    "company": "Stripe",
    "logo": "logos/stripe.com.png",
    "title": "Software Engineer, Metronome Infrastructure",
@@ -4583,16 +4305,6 @@
    "category": "SDE"
   },
   {
-   "company": "Genetec",
-   "logo": "logos/genetec.com.png",
-   "title": "Développeur(euse) logiciel / Software Developer - Dynamics / Power Platform",
-   "location": "Montreal, Quebec, Canada",
-   "url": "https://apply.workable.com/genetec-inc/j/598A4437BD/",
-   "first_seen": "2026-10-13",
-   "posted": "2026-09-22",
-   "category": "SDE"
-  },
-  {
    "company": "Fortinet",
    "logo": "logos/fortinet.com.png",
    "title": "Embedded Software Developer",
@@ -4600,16 +4312,6 @@
    "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24441",
    "first_seen": "2026-09-22",
    "posted": "2026-09-22",
-   "category": "SDE"
-  },
-  {
-   "company": "Valsoft Corporation",
-   "logo": "logos/valsoftcorp.com.png",
-   "title": "Chef de l'ingénierie | Head of Engineering",
-   "location": "Saint-Laurent, Quebec, Canada",
-   "url": "https://apply.workable.com/valsoft-corp/j/2B702756AC/",
-   "first_seen": "2026-10-13",
-   "posted": "2026-09-21",
    "category": "SDE"
   },
   {
@@ -4669,16 +4371,6 @@
    "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/20284",
    "first_seen": "2026-09-01",
    "posted": "2026-09-16",
-   "category": "SDE"
-  },
-  {
-   "company": "Genetec",
-   "logo": "logos/genetec.com.png",
-   "title": "Développeur(euse) logiciel / Software Developer - Edge Platform (Edge OS)",
-   "location": "Québec City, Quebec, Canada",
-   "url": "https://apply.workable.com/genetec-inc/j/F6D9FBF777/",
-   "first_seen": "2026-10-13",
-   "posted": "2026-09-15",
    "category": "SDE"
   },
   {
@@ -4890,16 +4582,6 @@
    "category": "SDE"
   },
   {
-   "company": "Genetec",
-   "logo": "logos/genetec.com.png",
-   "title": "Spécialiste en tests logiciels / Software Test Specialist - Mobile & Web Apps",
-   "location": "Montreal, Quebec, Canada",
-   "url": "https://apply.workable.com/genetec-inc/j/F8319FF65B/",
-   "first_seen": "2026-10-13",
-   "posted": "2026-09-01",
-   "category": "SDE"
-  },
-  {
    "company": "Sierra",
    "logo": "logos/sierra.ai.jpg",
    "title": "Software Engineer, Agent (New Grad 2027)",
@@ -4918,16 +4600,6 @@
    "first_seen": "2026-10-20",
    "posted": "2026-08-31",
    "category": "Other"
-  },
-  {
-   "company": "Genetec",
-   "logo": "logos/genetec.com.png",
-   "title": "Spécialiste en tests de logiciels / Software Test Specialist",
-   "location": "Montreal, Quebec, Canada",
-   "url": "https://apply.workable.com/genetec-inc/j/37D32F9F11/",
-   "first_seen": "2026-10-13",
-   "posted": "2026-08-31",
-   "category": "SDE"
   },
   {
    "company": "Stripe",
@@ -4967,16 +4639,6 @@
    "url": "https://jobs.smartrecruiters.com/gdmsi/744000145615878",
    "first_seen": "2026-10-13",
    "posted": "2026-08-26",
-   "category": "SDE"
-  },
-  {
-   "company": "Genetec",
-   "logo": "logos/genetec.com.png",
-   "title": "Développeur(euse) CloudOps / CloudOps Developer",
-   "location": "Montreal, Quebec, Canada",
-   "url": "https://apply.workable.com/genetec-inc/j/158B15A568/",
-   "first_seen": "2026-10-13",
-   "posted": "2026-08-25",
    "category": "SDE"
   },
   {
@@ -5030,26 +4692,6 @@
    "category": "Research"
   },
   {
-   "company": "Genetec",
-   "logo": "logos/genetec.com.png",
-   "title": "Développeur(euse) logiciel / Software Developer - Access Control SaaS",
-   "location": "Montreal, Quebec, Canada",
-   "url": "https://apply.workable.com/genetec-inc/j/46C9414CC4/",
-   "first_seen": "2026-10-13",
-   "posted": "2026-08-11",
-   "category": "SDE"
-  },
-  {
-   "company": "Genetec",
-   "logo": "logos/genetec.com.png",
-   "title": "Développeur(euse) logiciel / Software Developer - Access Control Embedded",
-   "location": "Montreal, Quebec, Canada",
-   "url": "https://apply.workable.com/genetec-inc/j/1ECCB83458/",
-   "first_seen": "2026-10-13",
-   "posted": "2026-08-11",
-   "category": "SDE"
-  },
-  {
    "company": "StackAdapt",
    "logo": "logos/stackadapt.com.png",
    "title": "Integrations Developer",
@@ -5100,16 +4742,6 @@
    "category": "SDE"
   },
   {
-   "company": "Genetec",
-   "logo": "logos/genetec.com.png",
-   "title": "Développeur(euse) logiciel / Software Developer - GoLang",
-   "location": "Montreal, Quebec, Canada; Sherbrooke, Quebec, Canada",
-   "url": "https://apply.workable.com/genetec-inc/j/9DC9768E16/",
-   "first_seen": "2026-10-13",
-   "posted": "2026-08-04",
-   "category": "SDE"
-  },
-  {
    "company": "Huawei",
    "logo": "logos/huawei.com.png",
    "title": "AI Computing Engineer – AI System Architecture",
@@ -5128,16 +4760,6 @@
    "first_seen": "2026-09-01",
    "posted": "2026-07-30",
    "category": "AI/ML"
-  },
-  {
-   "company": "Genetec",
-   "logo": "logos/genetec.com.png",
-   "title": "Testeur(euse) logiciel / Software Tester - Digital Information",
-   "location": "Montreal, Quebec, Canada",
-   "url": "https://apply.workable.com/genetec-inc/j/7EF88E15B2/",
-   "first_seen": "2026-10-13",
-   "posted": "2026-07-22",
-   "category": "SDE"
   },
   {
    "company": "ShyftLabs",
@@ -5188,16 +4810,6 @@
    "first_seen": "2026-09-01",
    "posted": "2026-07-20",
    "category": "SDE"
-  },
-  {
-   "company": "Genetec",
-   "logo": "logos/genetec.com.png",
-   "title": "Spécialiste en sécurité des réseaux / Network Security Specialist",
-   "location": "Montreal, Quebec, Canada",
-   "url": "https://apply.workable.com/genetec-inc/j/C92A57E8EA/",
-   "first_seen": "2026-10-13",
-   "posted": "2026-07-15",
-   "category": "Security"
   },
   {
    "company": "Magnet Forensics",
@@ -5290,16 +4902,6 @@
    "category": "AI/ML"
   },
   {
-   "company": "Genetec",
-   "logo": "logos/genetec.com.png",
-   "title": "Développeur(euse) logiciel .NET / .NET Software Developer",
-   "location": "Montreal, Quebec, Canada",
-   "url": "https://apply.workable.com/genetec-inc/j/145492924C/",
-   "first_seen": "2026-10-13",
-   "posted": "2026-06-08",
-   "category": "SDE"
-  },
-  {
    "company": "Huawei",
    "logo": "logos/huawei.com.png",
    "title": "Research Engineer - LLM Training & Alignment Systems",
@@ -5340,16 +4942,6 @@
    "category": "SDE"
   },
   {
-   "company": "Genetec",
-   "logo": "logos/genetec.com.png",
-   "title": "Développeur(euse) logiciel / Software Developer - Cloud (SC SaaS)",
-   "location": "Montreal, Quebec, Canada",
-   "url": "https://apply.workable.com/genetec-inc/j/07E69749DF/",
-   "first_seen": "2026-10-13",
-   "posted": "2026-05-26",
-   "category": "SDE"
-  },
-  {
    "company": "Fortinet",
    "logo": "logos/fortinet.com.png",
    "title": "Software Developer (FortiClient)",
@@ -5378,16 +4970,6 @@
    "first_seen": "2026-10-13",
    "posted": "2026-05-13",
    "category": "AI/ML"
-  },
-  {
-   "company": "Genetec",
-   "logo": "logos/genetec.com.png",
-   "title": "Développeur(euse) logiciel / Software Developer - Cloud (Edge OS)",
-   "location": "Québec City, Quebec, Canada",
-   "url": "https://apply.workable.com/genetec-inc/j/BFAF54C9C8/",
-   "first_seen": "2026-10-13",
-   "posted": "2026-05-12",
-   "category": "SDE"
   },
   {
    "company": "Waabi",
@@ -5510,16 +5092,6 @@
    "category": "SDE"
   },
   {
-   "company": "Genetec",
-   "logo": "logos/genetec.com.png",
-   "title": "Développeur(euse) logiciel - Fabrication / Software Developer - Manufacturing",
-   "location": "Montreal, Quebec, Canada",
-   "url": "https://apply.workable.com/genetec-inc/j/4949189077/",
-   "first_seen": "2026-10-13",
-   "posted": "2026-04-13",
-   "category": "SDE"
-  },
-  {
    "company": "Anthropic",
    "logo": "logos/anthropic.com.png",
    "title": "Anthropic Fellows Program, ML Systems & Reinforcement Learning",
@@ -5570,16 +5142,6 @@
    "category": "Research"
   },
   {
-   "company": "Genetec",
-   "logo": "logos/genetec.com.png",
-   "title": "Développeur(euse) logiciel / Software Developer - C#/.NET/Web (SC SaaS)",
-   "location": "Montreal, Quebec, Canada",
-   "url": "https://apply.workable.com/genetec-inc/j/43FC2659CA/",
-   "first_seen": "2026-10-13",
-   "posted": "2026-04-02",
-   "category": "SDE"
-  },
-  {
    "company": "Waabi",
    "logo": "logos/waabi.ai.jpg",
    "title": "Research Engineer, World Models",
@@ -5607,16 +5169,6 @@
    "url": "https://jobs.ashbyhq.com/feathery/d783ea74-34f5-4cb6-aedb-c6b87c617131",
    "first_seen": "2026-10-13",
    "posted": "2026-03-31",
-   "category": "SDE"
-  },
-  {
-   "company": "Genetec",
-   "logo": "logos/genetec.com.png",
-   "title": "Développeur(euse) logiciel / Software Developer - Device Integration (SC SaaS)",
-   "location": "Montreal, Quebec, Canada",
-   "url": "https://apply.workable.com/genetec-inc/j/5CDD92A325/",
-   "first_seen": "2026-10-13",
-   "posted": "2026-03-30",
    "category": "SDE"
   },
   {
@@ -5690,16 +5242,6 @@
    "category": "SDE"
   },
   {
-   "company": "Valsoft Corporation",
-   "logo": "logos/valsoftcorp.com.png",
-   "title": "GTM Engineer",
-   "location": "Remote; Canada",
-   "url": "https://apply.workable.com/valsoft-corp/j/FB5409ABF5/",
-   "first_seen": "2026-10-13",
-   "posted": "2026-03-04",
-   "category": "SDE"
-  },
-  {
    "company": "Stripe",
    "logo": "logos/stripe.com.png",
    "title": "Backend Engineer, Developer & End-user Experience Platform",
@@ -5707,16 +5249,6 @@
    "url": "https://stripe.com/jobs/search?gh_jid=7476555",
    "first_seen": "2026-10-14",
    "posted": "2026-03-03",
-   "category": "SDE"
-  },
-  {
-   "company": "Genetec",
-   "logo": "logos/genetec.com.png",
-   "title": "Développeur(euse) logiciel / Software Developer - Storage",
-   "location": "Montreal, Quebec, Canada",
-   "url": "https://apply.workable.com/genetec-inc/j/D5380E6C17/",
-   "first_seen": "2026-10-13",
-   "posted": "2026-03-02",
    "category": "SDE"
   },
   {
@@ -5737,16 +5269,6 @@
    "url": "https://www.amazon.jobs/en/jobs/3188595/applied-scientist-sales-ai",
    "first_seen": "2026-09-01",
    "posted": "2026-02-24",
-   "category": "AI/ML"
-  },
-  {
-   "company": "Valsoft Corporation",
-   "logo": "logos/valsoftcorp.com.png",
-   "title": "Développeur en IA - Québec | AI Developer - Quebec",
-   "location": "Remote; Quebec, Canada",
-   "url": "https://apply.workable.com/valsoft-corp/j/8733CEF690/",
-   "first_seen": "2026-10-13",
-   "posted": "2026-02-17",
    "category": "AI/ML"
   },
   {
@@ -5840,16 +5362,6 @@
    "category": "Other"
   },
   {
-   "company": "Genetec",
-   "logo": "logos/genetec.com.png",
-   "title": "Développeur(euse) logiciel / Software Developer - C#/Web",
-   "location": "Montreal, Quebec, Canada",
-   "url": "https://apply.workable.com/genetec-inc/j/376A3CBA80/",
-   "first_seen": "2026-10-13",
-   "posted": "2025-12-17",
-   "category": "SDE"
-  },
-  {
    "company": "Huawei",
    "logo": "logos/huawei.com.png",
    "title": "Power Communication Protocol Developer",
@@ -5857,16 +5369,6 @@
    "url": "https://huaweicanada.recruitee.com/o/power-communication-protocol-developer",
    "first_seen": "2026-09-01",
    "posted": "2025-12-11",
-   "category": "SDE"
-  },
-  {
-   "company": "Genetec",
-   "logo": "logos/genetec.com.png",
-   "title": "Développeur(euse) logiciel / Software Developer - Eventing",
-   "location": "Sherbrooke, Quebec, Canada",
-   "url": "https://apply.workable.com/genetec-inc/j/56CB1218A3/",
-   "first_seen": "2026-10-13",
-   "posted": "2025-12-03",
    "category": "SDE"
   },
   {
@@ -5947,26 +5449,6 @@
    "url": "https://huaweicanada.recruitee.com/o/compiler-engineer-2-16",
    "first_seen": "2026-09-01",
    "posted": "2025-06-16",
-   "category": "SDE"
-  },
-  {
-   "company": "Genetec",
-   "logo": "logos/genetec.com.png",
-   "title": "Spécialiste DevOps / DevOps Specialist - Dynamics 365 & Azure DevOps",
-   "location": "Montreal, Quebec, Canada",
-   "url": "https://apply.workable.com/genetec-inc/j/831CC24E50/",
-   "first_seen": "2026-10-13",
-   "posted": "2025-06-06",
-   "category": "Other"
-  },
-  {
-   "company": "Genetec",
-   "logo": "logos/genetec.com.png",
-   "title": "Développeur(euse) Logiciel / Software Developer- .NET (Cloud Platform)",
-   "location": "Montreal, Quebec, Canada",
-   "url": "https://apply.workable.com/genetec-inc/j/DFE49D3057/",
-   "first_seen": "2026-10-13",
-   "posted": "2025-06-03",
    "category": "SDE"
   },
   {
