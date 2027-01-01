@@ -1,10 +1,10 @@
 {
- "generated_at": "2027-01-01 02:07 UTC",
- "count": 598,
+ "generated_at": "2027-01-01 09:56 UTC",
+ "count": 595,
  "stats": {
   "sources": 180,
   "ats": 27,
-  "responded": 140
+  "responded": 143
  },
  "jobs": [
   {
@@ -1968,6 +1968,16 @@
    "category": "SDE"
   },
   {
+   "company": "CrowdStrike",
+   "logo": "logos/crowdstrike.com.png",
+   "title": "Software Development Engineer in Test - Agentic Automation (Remote, CAN)",
+   "location": "Canada - Remote AB; Canada - Remote ON; Canada - Remote NS; Canada - Remote NB; Canada - Remote BC; Canada - Remote, MB",
+   "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/CrowdStrikeCareers/job/Canada---Remote-AB/Software-Development-Engineer-in-Test---Agentic-Automation--Remote--CAN-_R30708",
+   "first_seen": "2026-11-02",
+   "posted": "2026-12-15",
+   "category": "SDE"
+  },
+  {
    "company": "Zaimler",
    "title": "Software Engineer, Query Engine",
    "location": "San Mateo, CA",
@@ -2324,15 +2334,6 @@
    "title": "Entry Level Software Engineer",
    "location": "Seattle, WA; Chicago, IL",
    "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509047008",
-   "first_seen": "2026-12-12",
-   "posted": "2026-12-11",
-   "category": "SDE"
-  },
-  {
-   "company": "BNSF Railway",
-   "title": "Product – Platform & Enterprise Full Stack Software Engineer",
-   "location": "Remote in USA",
-   "url": "https://bnsf.jobs2web.com/job/REMOTE-Product,-Platform-&-Enterprise-Full-Stack-Software-Engineer-III-(Remote-US)-US-76131/1413334400/?ats=successfactors",
    "first_seen": "2026-12-12",
    "posted": "2026-12-11",
    "category": "SDE"
@@ -3275,24 +3276,6 @@
    "category": "SDE"
   },
   {
-   "company": "Qualcomm",
-   "title": "Software Engineer - Software Engineering",
-   "location": "Santa Clara, CA",
-   "url": "https://qualcomm.eightfold.ai/careers/job/446722449905",
-   "first_seen": "2026-12-02",
-   "posted": "2026-12-02",
-   "category": "SDE"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "Software Engineer",
-   "location": "Santa Clara, CA",
-   "url": "https://go.vansh.nyc/1OP",
-   "first_seen": "2026-12-02",
-   "posted": "2026-12-02",
-   "category": "SDE"
-  },
-  {
    "company": "NVIDIA",
    "logo": "logos/nvidia.com.png",
    "title": "Deep Learning Software Engineering Intern - Summer 2027",
@@ -3316,16 +3299,6 @@
    "title": "System Software Engineer",
    "location": "San Francisco, CA +1",
    "url": "https://jobs.ashbyhq.com/cocodelivery/c7f03bf4-2a9a-4b34-acd4-e770ad326f64",
-   "first_seen": "2026-12-02",
-   "posted": "2026-12-02",
-   "category": "SDE"
-  },
-  {
-   "company": "ByteDance",
-   "logo": "logos/bytedance.com.png",
-   "title": "Software Engineer Graduate - Infrastructure Distributed Storage",
-   "location": "San Jose, CA",
-   "url": "https://jobs.bytedance.com/en/position/7714132455716948277/detail",
    "first_seen": "2026-12-02",
    "posted": "2026-12-02",
    "category": "SDE"
