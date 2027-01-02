@@ -1,10 +1,10 @@
 {
- "generated_at": "2027-01-02 05:50 UTC",
- "count": 587,
+ "generated_at": "2027-01-02 13:30 UTC",
+ "count": 583,
  "stats": {
   "sources": 180,
   "ats": 27,
-  "responded": 144
+  "responded": 142
  },
  "jobs": [
   {
@@ -259,16 +259,6 @@
    "first_seen": "2026-12-29",
    "posted": "2026-12-28",
    "category": "Research"
-  },
-  {
-   "company": "Microsoft",
-   "logo": "logos/microsoft.com.png",
-   "title": "Software Engineer",
-   "location": "Redmond, WA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557159027",
-   "first_seen": "2026-12-29",
-   "posted": "2026-12-28",
-   "category": "SDE"
   },
   {
    "company": "Micron Technology",
@@ -1978,16 +1968,6 @@
    "category": "SDE"
   },
   {
-   "company": "CrowdStrike",
-   "logo": "logos/crowdstrike.com.png",
-   "title": "Software Development Engineer in Test - Agentic Automation (Remote, CAN)",
-   "location": "Canada - Remote AB; Canada - Remote ON; Canada - Remote NS; Canada - Remote NB; Canada - Remote BC; Canada - Remote, MB",
-   "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/CrowdStrikeCareers/job/Canada---Remote-AB/Software-Development-Engineer-in-Test---Agentic-Automation--Remote--CAN-_R30708",
-   "first_seen": "2026-11-02",
-   "posted": "2026-12-15",
-   "category": "SDE"
-  },
-  {
    "company": "Zaimler",
    "title": "Software Engineer, Query Engine",
    "location": "San Mateo, CA",
@@ -3180,16 +3160,6 @@
    "category": "AI/ML"
   },
   {
-   "company": "NVIDIA",
-   "logo": "logos/nvidia.com.png",
-   "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
-   "location": "Canada, Toronto; Canada, Remote",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447",
-   "first_seen": "2026-12-04",
-   "posted": "2026-12-02",
-   "category": "AI/ML"
-  },
-  {
    "company": "Fortinet",
    "logo": "logos/fortinet.com.png",
    "title": "Embedded Software Developer",
@@ -3208,16 +3178,6 @@
    "first_seen": "2026-12-03",
    "posted": "2026-12-02",
    "category": "Security"
-  },
-  {
-   "company": "NVIDIA",
-   "logo": "logos/nvidia.com.png",
-   "title": "Deep Learning Software Engineering Intern - Summer 2027",
-   "location": "Canada, Toronto; Canada, Remote",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1",
-   "first_seen": "2026-12-02",
-   "posted": "2026-12-01",
-   "category": "AI/ML"
   },
   {
    "company": "Canadian Bank Note",
